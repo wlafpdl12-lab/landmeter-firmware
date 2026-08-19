@@ -1,0 +1,50 @@
+{
+  "target": "v1.1.8-stock",
+  "allowed": [
+    "landmeter_C3_kr_atgm_111",
+    "landmeter_C3_kr_atgm_116",
+    "landmeter_C3_kr_atgm_118"
+  ],
+  "versions": [
+    {
+      "name": "v1.1.8-stock",
+      "note": "1.1.8 순정 (2026-08-14 벤더 신펌) — 충전화면 정식지원, 차분계정 알림, WiFi 이름 변경",
+      "file": "v1.1.8-stock.app",
+      "url": "https://raw.githubusercontent.com/wlafpdl12-lab/landmeter-firmware/main/firmware/v1.1.8-stock.app",
+      "size": 1674480,
+      "sha256": "d426287dcd8102714ec4120868f34201d9c3c92539d8f412f2627b2d3d412093",
+      "project": "landmeter_C3_kr_atgm_118",
+      "build": "Aug 14 2026 11:17:50"
+    },
+    {
+      "name": "v1.1.6-patched-areafix",
+      "note": "1.1.6 개선판 + 면적 경계보정 (실제 측정값은 개선판과 동일)",
+      "file": "v1.1.6-patched-areafix.app",
+      "url": "https://raw.githubusercontent.com/wlafpdl12-lab/landmeter-firmware/main/firmware/v1.1.6-patched-areafix.app",
+      "size": 1666112,
+      "sha256": "77b1ea721c4829c3816376164fc382a876c3bb83d81506d578c8709da022fec8",
+      "project": "landmeter_C3_kr_atgm_116",
+      "build": "Jul  6 2026 14:53:20"
+    },
+    {
+      "name": "v1.1.6-patched",
+      "note": "1.1.6 개선판 — 충전기 자동부팅, 배터리 즉시표시, 충전 애니메이션, 전원버튼 2초",
+      "file": "v1.1.6-patched.app",
+      "url": "https://raw.githubusercontent.com/wlafpdl12-lab/landmeter-firmware/main/firmware/v1.1.6-patched.app",
+      "size": 1666112,
+      "sha256": "ceaa0e9f8bbe5d56fab798a08b132c244229eba51d9b9778eb5889d6ff23521c",
+      "project": "landmeter_C3_kr_atgm_116",
+      "build": "Jul  6 2026 14:53:20"
+    },
+    {
+      "name": "v1.1.1-stock",
+      "note": "1.1.1 순정 — 되돌려야 할 때 사용",
+      "file": "v1.1.1-stock.app",
+      "url": "https://raw.githubusercontent.com/wlafpdl12-lab/landmeter-firmware/main/firmware/v1.1.1-stock.app",
+      "size": 1742688,
+      "sha256": "36c4fdd0c62c2f9304fc2e2325eaf61a11b4daa5267241b35da71de221b9eca8",
+      "project": "landmeter_C3_kr_atgm_111",
+      "build": "Mar 27 2026 10:54:26"
+    }
+  ]
+}
